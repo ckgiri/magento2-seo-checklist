@@ -1,0 +1,68 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Men's Black Leather Boots",
+  "description": "Hand-stitched full-grain leather boots with a waterproof lining and rubber sole.",
+  "sku": "MB-BLK-001",
+  "gtin13": "0123456789012",
+  "mpn": "MB-001",
+  "brand": {
+    "@type": "Brand",
+    "name": "Example Brand"
+  },
+  "image": [
+    "https://example.com/media/catalog/product/b/o/boots-front.jpg",
+    "https://example.com/media/catalog/product/b/o/boots-side.jpg"
+  ],
+  "url": "https://example.com/mens-black-leather-boots.html",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.6",
+    "reviewCount": "128"
+  },
+  "review": [
+    {
+      "@type": "Review",
+      "author": { "@type": "Person", "name": "A. Customer" },
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+      "reviewBody": "Comfortable from day one and fully waterproof."
+    }
+  ],
+  "offers": {
+    "@type": "Offer",
+    "url": "https://example.com/mens-black-leather-boots.html",
+    "priceCurrency": "USD",
+    "price": "149.00",
+    "priceValidUntil": "2027-12-31",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": { "@type": "Organization", "name": "Example Store" },
+    "shippingDetails": {
+      "@type": "OfferShippingDetails",
+      "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "USD" },
+      "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "US" },
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "handlingTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 1, "unitCode": "DAY" },
+        "transitTime": { "@type": "QuantitativeValue", "minValue": 2, "maxValue": 5, "unitCode": "DAY" }
+      }
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "applicableCountry": "US",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 30,
+      "returnMethod": "https://schema.org/ReturnByMail",
+      "returnFees": "https://schema.org/FreeReturn"
+    }
+  }
+}
+</script>
+<!--
+In Magento, output this from your theme's catalog_product_view.xml / a custom block,
+using the real product data (final price incl. special price, stock status, currency).
+Only one Product block per page: remove Luma's microdata (itemprop) if you use this.
+For configurable products, consider "@type": "ProductGroup" with "hasVariant".
+Validate: https://search.google.com/test/rich-results
+-->

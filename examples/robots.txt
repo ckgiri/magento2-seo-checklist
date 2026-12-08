@@ -1,0 +1,62 @@
+# robots.txt for Magento 2 - a starting point. Adjust to your store.
+# Paste into: Content > Design > Configuration > (website) > Search Engine Robots
+#             > "Edit custom instruction of robots.txt File"
+# Never block /static/ or /media/ - Google needs CSS, JS and images to render pages.
+
+User-agent: *
+
+# Account, cart, checkout, wishlist, compare
+Disallow: /checkout/
+Disallow: /customer/
+Disallow: /wishlist/
+Disallow: /catalog/product_compare/
+Disallow: /sendfriend/
+Disallow: /review/product/list/
+
+# Internal search results
+Disallow: /catalogsearch/
+Disallow: /search/
+
+# Non-SEO URLs and system paths
+Disallow: /index.php/
+Disallow: /catalog/product/view/
+Disallow: /catalog/category/view/
+Disallow: /*?SID=
+
+# Sorting, view mode and page-size parameters
+Disallow: /*?*product_list_order=
+Disallow: /*?*product_list_dir=
+Disallow: /*?*product_list_limit=
+Disallow: /*?*product_list_mode=
+
+# Layered navigation filters that are NOT landing pages.
+# Remove a line if you want that filter indexed. Use attribute codes from your store.
+Disallow: /*?*price=
+Disallow: /*?*size=
+# Disallow: /*?*color=
+# Disallow: /*?*manufacturer=
+
+# ---------------------------------------------------------------------------
+# AI crawlers - choose your policy (see the SEO checklist, section 14)
+# Search/answer bots (visibility in AI answers):
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# Training crawlers - uncomment to opt out:
+# User-agent: GPTBot
+# Disallow: /
+#
+# User-agent: Google-Extended
+# Disallow: /
+#
+# User-agent: ClaudeBot
+# Disallow: /
+#
+# User-agent: CCBot
+# Disallow: /
+# ---------------------------------------------------------------------------
+
+Sitemap: https://example.com/sitemap.xml
